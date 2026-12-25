@@ -4,7 +4,7 @@ const vm = require('node:vm')
 const { languages } = require('../i18n/translate.cjs')
 const { outputDirectory } = require('../vercel.json')
 const read = name => fs.readFileSync(outputDirectory + '/' + name, 'utf8')
-const root = new URL(process.env.SITE_URL || 'https://coshaman.github.io/freefall/').href.replace(/\/?$/, '/')
+const root = new URL(process.env.SITE_URL || 'https://www.coshaman.com/freefall/').href.replace(/\/?$/, '/')
 const sitemap = read('sitemap.xml')
 const titles = new Set(), descriptions = new Set()
 for (const lang of ['', ...languages]) {
@@ -24,6 +24,16 @@ for (const lang of ['', ...languages]) {
   assert.equal(data.inLanguage, lang)
   assert.equal(data.url, root + dir)
   assert(page.includes(data.image))
+  assert(page.includes('href="./guide/"'))
+  const guide = read(dir + 'guide/index.html')
+  const guideURL = root + dir + 'guide/'
+  assert(guide.includes('<link rel="canonical" href="' + guideURL + '">'))
+  assert(sitemap.includes('<loc>' + guideURL + '</loc>'))
+  assert(guide.includes('href="../"'))
+  assert.equal(guide.match(/<section>/g).length, 7)
+  for (const code of languages) {
+    assert(guide.includes(`hreflang="${code}" href="${root}${code}/guide/"`))
+  }
   if (lang !== 'ko') assert.doesNotMatch(page.replaceAll('한국어', ''), /[가-힣]/)
 }
 assert.equal(titles.size, languages.length)

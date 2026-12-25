@@ -87,7 +87,11 @@ async function verify() {
     })
     await unsupported.goto(base + '/ko/')
     await unsupported.locator('#startupText').filter({ hasText: 'WebGL 2' }).waitFor()
-    assert(await unsupported.locator('#startup a').isVisible())
+    assert(await unsupported.locator('#startup a[href=""]').isVisible())
+    await unsupported.click('#guideLink')
+    await unsupported.waitForURL(base + '/ko/guide/')
+    assert.equal(await unsupported.locator('section').count(), 7)
+    assert.equal(await unsupported.locator('script[src]').count(), 0)
     console.log('Web build, five modes, local storage, offline file and WebGL fallback passed')
   } finally {
     server.close()

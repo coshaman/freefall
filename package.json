@@ -10,6 +10,7 @@
     "dev": "npm run build && npm run preview",
     "build": "node build.cjs --web",
     "offline": "node build.cjs --offline",
+    "stage:domain": "npm run build && node tests/site.cjs && node scripts/stage-domain.cjs",
     "preview": "node scripts/preview.cjs",
     "test": "node scripts/test.cjs",
     "test:browser": "node tests/browser.cjs",

@@ -1,6 +1,8 @@
 # FREEFALL
 
-[**Play FREEFALL**](https://coshaman.github.io/freefall/) · [한국어](https://coshaman.github.io/freefall/ko/) · [English](https://coshaman.github.io/freefall/en/) · [日本語](https://coshaman.github.io/freefall/ja/) · [Español](https://coshaman.github.io/freefall/es/) · [Português](https://coshaman.github.io/freefall/pt/) · [Français](https://coshaman.github.io/freefall/fr/)
+[**Play FREEFALL**](https://www.coshaman.com/freefall/) · [한국어](https://www.coshaman.com/freefall/ko/) · [English](https://www.coshaman.com/freefall/en/) · [日本語](https://www.coshaman.com/freefall/ja/) · [Español](https://www.coshaman.com/freefall/es/) · [Português](https://www.coshaman.com/freefall/pt/) · [Français](https://www.coshaman.com/freefall/fr/)
+
+[파쿠르 조작과 탈출 공략](https://www.coshaman.com/freefall/ko/guide/) · [Parkour controls & police escape guide](https://www.coshaman.com/freefall/en/guide/)
 
 A first-person browser game built with Three.js. Leap between skyscrapers, slide down sloping glass roofs, escape a police chase or skydive through nine rings. Use a desktop browser with WebGL 2, a keyboard and a mouse. Open the guide in the main menu for controls.
 
@@ -72,6 +74,8 @@ Easy에서는 자동 낙하산과 벽차기를 사용할 수 있습니다. Norma
 - `tests/`에는 현재 버전의 검증 코드가 있습니다. 저장 단계나 경로를 바꿀 때는 기존 저장 데이터 변환과 완주 테스트를 함께 확인하세요.
 
 ### 저장과 라이선스
+
+[기존 GitHub Pages 주소](https://coshaman.github.io/freefall/)와 개인 도메인의 진행 기록은 서로 분리됩니다. 예전 기록을 이어가려면 기존 주소를 이용하세요.
 
 게임 코드가 스토리 진행도, 연습 완료 여부, 최고점, 선택한 언어와 설정을 브라우저의 localStorage에 저장합니다. 계정이나 별도 게임 서버는 사용하지 않습니다. 브라우저의 사이트 데이터를 삭제하면 기록이 지워집니다. 로컬 파일, 개발 서버, 미리보기 URL, 실제 배포 도메인은 저장 기록을 공유하지 않습니다.
 

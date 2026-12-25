@@ -12,7 +12,7 @@ header nav [aria-current]{color:#dcff41}
 #guide h2{font-size:20px;margin:0;color:#dcff41}
 #guide h3{font-size:16px;margin:20px 0 6px}
 body.menu #guide p{font:400 15px/1.55 system-ui;margin:0;color:#dfecff;max-width:none;white-space:normal}
-body.menu #guide p:last-child{margin-top:16px;color:#e1ff87}
+body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 .menu main{max-width:91vw}
 .menu :is(#choices,#weather,#prefs,#settings,#actions){flex-wrap:wrap}
 @media(max-width:950px),(max-height:680px){
@@ -27,3 +27,5 @@ body.menu #guide p:last-child{margin-top:16px;color:#e1ff87}
  body.menu #ui{height:auto;min-height:100%}
  body.menu main,body[data-park].menu main{position:relative;top:auto;left:auto;transform:none;margin:82px 5vw 26px}
 }
+#startup a[hidden]+#guideLink{animation:offerRetry 0s 12s backwards}
+#startup #guideLink,main noscript a{color:#dcff41}

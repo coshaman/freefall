@@ -1,0 +1,92 @@
+{
+  "ko": {
+    "title": "옥상 파쿠르 조작법과 경찰 추격 탈출 공략",
+    "play": "게임 시작",
+    "description": "FREEFALL에서 지붕 사이를 건너고 파이프를 잡는 법, 순찰차 운전과 하수도 은신, 모드별 낙하산 키를 확인하세요.",
+    "alt": "유리 옥상 위 낙하산 장비와 다음 목표를 가리키는 화살표",
+    "rows": [
+      "마우스로 다음 옥상의 착지점을 바라보고 직선으로 달리세요. C로 시점을 정렬하고 [ 또는 ]로 감도를 조절할 수 있습니다.",
+      "달리면서 F로 경사면을 타고 내려가세요. 착지 직전 공중에서 F를 눌러 구르기를 준비하세요. 높은 곳에서 떨어질 때는 낙하산이 필요합니다.",
+      "노란 파이프 가까이에서 E를 길게 누르세요. 매달리면 W로 올라가고 S로 내려갑니다. 꼭대기에서 추격자 위치를 확인한 뒤 이동하세요. Q를 누르면 손을 놓습니다.",
+      "순찰차 옆에서 Q를 누르세요. W와 S로 속도를 조절하고 A와 D로 방향을 바꿉니다. Space로 정차한 뒤 Q로 내리세요.",
+      "맨홀 위에서 Q를 누른 뒤 통로 옆의 파란 벽감을 찾으세요. 안쪽에서 Z를 계속 눌러 숨고 사다리에서 Q로 나오세요.",
+      "스토리에서는 장비를 획득한 뒤 B로 낙하산을 폅니다. Normal과 Hard에서는 직접 펴야 합니다. 링 코스에서는 고도가 200m 이하일 때 E를 누르세요.",
+      "파쿠르에서 V로 저사양 모드를 켤 수 있습니다. 마우스가 고정되지 않으면 화면을 드래그하세요. P는 일시정지, M은 음소거입니다."
+    ]
+  },
+  "en": {
+    "title": "Rooftop parkour controls and police escape guide",
+    "play": "Play now",
+    "description": "Learn how to roll on landing, climb a pipe, drive a patrol car, hide in the sewers and open the right parachute in each FREEFALL mode.",
+    "alt": "Parachute pack on a glass roof beneath the next objective marker",
+    "rows": [
+      "Look at the landing spot on the next roof and run straight at it. Press C to centre the view. Use [ and ] to adjust mouse sensitivity.",
+      "Slide down a sloping roof with F while sprinting. Press F in the air just before landing to prepare a roll. Use a parachute for large drops.",
+      "Hold E close to a yellow pipe. Once you have a grip, climb with W or descend with S. Check the rooftop for pursuers before going over the edge. Q lets go.",
+      "Press Q beside a patrol car. Control speed with W and S and steer with A and D. Brake to a stop with Space before pressing Q to exit.",
+      "Press Q on a manhole. Find a blue recess beside the sewer tunnel and hold Z inside it to hide. Press Q at a ladder to return to the street.",
+      "In Story mode, collect a parachute and press B to deploy it. Normal and Hard require manual deployment. In Ring run, use E at or below 200 m.",
+      "Press V for lower graphics settings in parkour. If the mouse won't lock, drag to look around. Press P to pause or M to mute."
+    ]
+  },
+  "ja": {
+    "title": "屋上パルクールの操作方法と警察から逃げるコツ",
+    "play": "プレイする",
+    "description": "FREEFALLの着地ロール、パイプの登り方、パトカーの運転、下水道での隠れ方、モード別のパラシュート操作を紹介します。",
+    "alt": "ガラス屋根に置かれたパラシュートと目標を示す矢印",
+    "rows": [
+      "隣の屋上の着地点をマウスで見ながら、まっすぐ走ります。Cで視点を正面に戻し、[ と ] でマウス感度を調整できます。",
+      "ダッシュ中にFで斜面を滑り降ります。着地直前に空中でFを押すとロールの準備ができます。高所から降りるときはパラシュートを使いましょう。",
+      "黄色いパイプの近くでEを長押しします。つかんだらWで上り、Sで下ります。屋上の追跡者の位置を確認してから乗り越えましょう。Qで手を離します。",
+      "パトカーの横でQを押して乗り込みます。WとSで速度を調整し、AとDでハンドルを切ります。Spaceで停車してからQで降ります。",
+      "マンホールの上でQを押します。下水道の通路脇にある青いくぼみに入り、Zを長押しして隠れます。はしごの前でQを押すと地上に戻れます。",
+      "ストーリーではパラシュートを入手した後にBで開きます。NormalとHardは手動です。リングコースでは高度200m以下でEを押してください。",
+      "パルクールではVで描画負荷を下げられます。マウスを固定できない場合はドラッグで視点を動かします。Pで一時停止、Mで消音です。"
+    ]
+  },
+  "es": {
+    "title": "Controles de parkour y cómo escapar de la policía",
+    "play": "Jugar",
+    "description": "Aprende a rodar al caer, trepar por tuberías, conducir un coche patrulla, esconderte en las alcantarillas y abrir el paracaídas en FREEFALL.",
+    "alt": "Paracaídas sobre un techo de cristal bajo la flecha del objetivo",
+    "rows": [
+      "Apunta con el ratón al lugar donde quieres aterrizar y corre en línea recta. Pulsa C para centrar la vista. Ajusta la sensibilidad con [ y ].",
+      "Al correr, usa F para deslizarte por una pendiente. Pulsa F en el aire justo antes de tocar el suelo para preparar una voltereta. Usa el paracaídas para grandes caídas.",
+      "Mantén E junto a una tubería amarilla. Una vez sujeto, sube con W o baja con S. Localiza a los perseguidores antes de salir al tejado. Pulsa Q para soltarte.",
+      "Pulsa Q junto al coche patrulla. Regula la velocidad con W y S y gira con A y D. Frena con Espacio hasta detenerte y sal con Q.",
+      "Pulsa Q sobre una alcantarilla. Entra en un hueco azul junto al túnel y mantén Z para esconderte. Pulsa Q junto a una escalera para salir a la calle.",
+      "En Historia, recoge el paracaídas y ábrelo con B. En Normal y Hard debes abrirlo manualmente. En Aros, pulsa E a 200 m o menos.",
+      "En parkour, pulsa V para reducir la carga gráfica. Si el ratón no queda bloqueado, arrastra para mirar alrededor. P pausa el juego y M silencia el sonido."
+    ]
+  },
+  "pt": {
+    "title": "Controles de parkour e dicas para fugir da polícia",
+    "play": "Jogar",
+    "description": "Aprenda a rolar na aterrissagem, subir em canos, dirigir uma viatura, se esconder no esgoto e abrir o paraquedas em cada modo de FREEFALL.",
+    "alt": "Paraquedas sobre um telhado de vidro sob a seta do objetivo",
+    "rows": [
+      "Mire com o mouse no ponto de chegada no outro telhado e corra em linha reta. Pressione C para centralizar a câmera. Ajuste a sensibilidade com [ e ].",
+      "Durante a corrida, use F para deslizar pela inclinação. Aperte F no ar pouco antes de tocar o chão para preparar um rolamento. Use o paraquedas em quedas altas.",
+      "Segure E perto de um cano amarelo. Quando estiver pendurado, suba com W ou desça com S. Confira a posição dos perseguidores antes de chegar ao topo. Aperte Q para soltar.",
+      "Aperte Q ao lado de uma viatura. Controle a velocidade com W e S e vire com A e D. Freie com Espaço até parar e saia com Q.",
+      "Aperte Q em cima de um bueiro. Entre em um recuo azul na lateral do túnel e segure Z para se esconder. Aperte Q perto de uma escada para voltar à rua.",
+      "Em História, colete o paraquedas e abra com B. A abertura é manual nos níveis Normal e Hard. Em Argolas, aperte E a 200 m de altura ou menos.",
+      "Em parkour, V reduz a carga gráfica. Se o mouse não ficar preso à janela, arraste para olhar ao redor. P pausa o jogo e M desliga o som."
+    ]
+  },
+  "fr": {
+    "title": "Commandes de parkour et astuces pour semer la police",
+    "play": "Jouer",
+    "description": "Découvrez comment rouler à la réception, grimper aux tuyaux, conduire une voiture de police, se cacher dans les égouts et ouvrir le parachute dans FREEFALL.",
+    "alt": "Parachute sur un toit en verre sous la flèche de l'objectif",
+    "rows": [
+      "Visez le point de réception sur le toit suivant avec la souris et courez en ligne droite. Appuyez sur C pour recentrer la vue. Réglez la sensibilité avec [ et ].",
+      "En pleine course, appuyez sur F pour glisser sur la pente. Dans les airs, appuyez sur F juste avant de toucher le sol pour préparer une roulade. Pour les grandes chutes, utilisez le parachute.",
+      "Maintenez E près d'un tuyau jaune. Une fois accroché, montez avec W ou descendez avec S. Repérez les poursuivants avant de franchir le rebord. Appuyez sur Q pour lâcher prise.",
+      "Appuyez sur Q à côté de la voiture de police. Réglez la vitesse avec W et S et tournez avec A et D. Freinez avec Espace jusqu'à l'arrêt, puis sortez avec Q.",
+      "Appuyez sur Q sur une plaque d'égout. Entrez dans un renfoncement bleu le long du tunnel et maintenez Z pour vous cacher. Appuyez sur Q près d'une échelle pour ressortir.",
+      "En mode Histoire, récupérez le parachute et ouvrez-le avec B. En Normal et Hard, l'ouverture est manuelle. En mode Anneaux, appuyez sur E à 200 m d'altitude ou moins.",
+      "En parkour, V réduit la charge graphique. Si la souris ne se verrouille pas, faites glisser la vue. P met le jeu en pause et M coupe le son."
+    ]
+  }
+}
