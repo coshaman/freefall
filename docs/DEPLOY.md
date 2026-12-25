@@ -46,7 +46,7 @@ git -C .release-portfolio push origin master
 
 - [기본 주소](https://www.coshaman.com/freefall/)에서만 언어를 고릅니다. 메뉴에서 선택해 저장한 값, 대표 지역 시간대, 브라우저의 지원 언어 순으로 확인하고 모두 일치하지 않으면 영어를 사용합니다. 위치 권한이나 외부 IP 조회 서비스는 사용하지 않습니다. 여행 중이거나 기기 설정이 다르면 실제 지역과 다를 수 있습니다.
 - 특정 언어로 공유하려면 주소 끝에 `ko/`, `en/`, `ja/`, `es/`, `pt/`, `fr/`를 넣습니다. 직접 연 주소는 자동 전환하지 않습니다. 언어를 바꿔도 동일한 도메인에 저장한 게임 진행도는 유지됩니다.
-- `i18n/pages.json`은 제목, 요약, 플레이 가이드를 담습니다. `i18n/guides.json`의 공략은 언어별 `guide/`에서 게임을 실행하지 않고 읽을 수 있습니다. 게임 문구는 `i18n/labels.json`에서 한국어, 영어, 일본어, 스페인어, 포르투갈어, 프랑스어 순으로 관리합니다. 게임 규칙이나 조작이 바뀌면 두 파일을 함께 확인하세요.
+- `i18n/pages.json`은 제목, 요약, 플레이 가이드를 담습니다. `i18n/guides.json`의 공략은 언어별 `guide/`에서 게임을 실행하지 않고 읽을 수 있습니다. `i18n/chases.json`은 언어별 `police-chase/`에서 두 모드를 비교합니다. 게임 주소 뒤에 `#story` 또는 `#parkour`를 붙이면 해당 모드가 선택됩니다. 게임 문구는 `i18n/labels.json`에서 한국어, 영어, 일본어, 스페인어, 포르투갈어, 프랑스어 순으로 관리합니다. 게임 규칙이나 조작이 바뀌면 두 파일을 함께 확인하세요.
 - [사이트맵](https://www.coshaman.com/freefall/sitemap.xml)과 각 페이지의 canonical, hreflang, 공유 이미지, VideoGame 데이터를 빌드할 때 생성합니다. 검색 노출 현황은 소유권을 확인한 Google Search Console URL 접두어 속성에서 사이트맵을 제출하고 추적할 수 있습니다.
 - 기본 공개 주소를 바꾸면 빌드 환경의 `SITE_URL`을 새 HTTPS 주소로 지정하고 README와 GitHub의 홈페이지도 수정합니다. 다른 경로에서도 실행되도록 에셋은 상대 경로로 연결합니다. Vercel을 이용할 경우 `vercel.json`에 있는 빌드 설정을 사용할 수 있습니다.
 

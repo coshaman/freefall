@@ -2,9 +2,9 @@
   "ko": {
     "name": "한국어",
     "locale": "ko_KR",
-    "title": "FREEFALL | 1인칭 옥상 파쿠르 게임과 3D 자유낙하",
-    "description": "설치 없이 PC 브라우저에서 즐기는 무료 3D 파쿠르 게임. 유리 지붕을 미끄러져 경찰의 추격을 피하고, 1,200m 상공에서 낙하산 착륙에 도전하세요.",
-    "subtitle": "1인칭 옥상 파쿠르와 자유낙하",
+    "title": "경찰한테 쫓기는 1인칭 파쿠르 게임 | FREEFALL",
+    "description": "옥상에서 경찰을 피해 달리고, 맨홀로 숨어들고, 경찰차를 타고 도망가는 무료 3D 웹게임. 설치 없이 PC에서 도주 미션 21개와 1,200m 자유낙하에 도전하세요.",
+    "subtitle": "경찰 추격전과 옥상 파쿠르, 1,200m 자유낙하",
     "guide": "플레이 가이드",
     "sections": [
       [
@@ -25,9 +25,9 @@
   "en": {
     "name": "English",
     "locale": "en_US",
-    "title": "FREEFALL | First-Person Rooftop Parkour & Skydiving Game",
-    "description": "Play free in your browser. Sprint across rooftops, slide down glass roofs, escape a police chase or try a 1,200 m parachute landing in this 3D first-person game.",
-    "subtitle": "First-person rooftop parkour and skydiving",
+    "title": "Escape the Police: 3D Rooftop Parkour Game | FREEFALL",
+    "description": "Run from the cops across glass rooftops, hide in the sewers and drive a police car to escape. Free first-person browser game with parkour and a 1,200 m skydive.",
+    "subtitle": "Rooftop parkour, police chases and skydiving",
     "guide": "How to play",
     "sections": [
       [
@@ -48,9 +48,9 @@
   "ja": {
     "name": "日本語",
     "locale": "ja_JP",
-    "title": "FREEFALL｜一人称視点の屋上パルクール・スカイダイビングゲーム",
-    "description": "インストール不要の無料3Dブラウザゲーム。ガラスの斜面を滑り、ビルの屋上を飛び移って警察の追跡をかわそう。高度1,200mからのパラシュート着地にも挑戦できます。",
-    "subtitle": "屋上パルクールと自由落下を一人称視点で体験",
+    "title": "警察から逃げる3Dパルクールゲーム｜FREEFALL",
+    "description": "ビルの屋上を飛び移り、下水道に隠れ、パトカーで逃走。インストール不要の無料PCブラウザゲーム。全21の目標を追う一人称の逃走劇や高度1,200mの自由落下に挑戦しよう。",
+    "subtitle": "屋上パルクール・警察との追いかけっこ・自由落下",
     "guide": "遊び方",
     "sections": [
       [
@@ -71,9 +71,9 @@
   "es": {
     "name": "Español",
     "locale": "es_ES",
-    "title": "FREEFALL | Juego de parkour en azoteas y paracaidismo 3D",
-    "description": "Juega gratis en tu navegador. Salta entre edificios en primera persona, deslízate por tejados de cristal y escapa de la policía o lánzate en paracaídas desde 1.200 m.",
-    "subtitle": "Parkour en azoteas y caída libre en primera persona",
+    "title": "Escapa de la policía con parkour en 3D | FREEFALL",
+    "description": "Huye de la policía por las azoteas, escóndete en las alcantarillas y escapa en un coche patrulla. Juega gratis en tu navegador de PC, sin descargar nada.",
+    "subtitle": "Parkour en azoteas, persecuciones y caída libre",
     "guide": "Cómo jugar",
     "sections": [
       [
@@ -94,9 +94,9 @@
   "pt": {
     "name": "Português",
     "locale": "pt_BR",
-    "title": "FREEFALL | Jogo de parkour nos telhados e salto de paraquedas",
-    "description": "Jogue grátis no navegador em primeira pessoa. Salte entre prédios, deslize por telhados de vidro, fuja da polícia ou treine o pouso de paraquedas a partir de 1.200 m.",
-    "subtitle": "Parkour nos telhados e queda livre em primeira pessoa",
+    "title": "Fuja da polícia com parkour em 3D | FREEFALL",
+    "description": "Corra pelos telhados, esconda-se no esgoto e fuja de viatura em 21 objetivos. Jogo grátis em primeira pessoa para PC, direto no navegador, sem baixar.",
+    "subtitle": "Parkour nos telhados, fuga da polícia e queda livre",
     "guide": "Como jogar",
     "sections": [
       [
@@ -117,9 +117,9 @@
   "fr": {
     "name": "Français",
     "locale": "fr_FR",
-    "title": "FREEFALL | Jeu de parkour sur les toits et de chute libre 3D",
-    "description": "Jouez gratuitement dans votre navigateur. Sautez entre les immeubles en vue subjective, échappez à la police ou tentez un saut en parachute à 1 200 m d'altitude.",
-    "subtitle": "Parkour sur les toits et chute libre à la première personne",
+    "title": "Échappez à la police en parkour 3D | FREEFALL",
+    "description": "Semez la police sur les toits, cachez-vous dans les égouts et fuyez en voiture de patrouille. Jeu gratuit en vue subjective sur navigateur PC, sans téléchargement.",
+    "subtitle": "Parkour sur les toits, poursuites et chute libre",
     "guide": "Comment jouer",
     "sections": [
       [

@@ -17,8 +17,8 @@ if (!home.includes('rel="canonical" href="https://www.coshaman.com/freefall/"'))
 }
 const assets = fs.readdirSync(source('assets')).filter(file => /^game-[A-Z0-9]+\.js$/.test(file))
 if (assets.length !== 1) throw Error('Expected one game bundle')
-const files = ['index.html', 'preview.jpg', 'language.js', 'sitemap.xml', 'assets/' + assets[0],
-  ...languages.flatMap(code => [code + '/index.html', code + '/guide/index.html'])]
+const files = ['index.html', 'preview.jpg', 'patrol.jpg', 'language.js', 'sitemap.xml', 'assets/' + assets[0],
+  ...languages.flatMap(code => [code + '/index.html', code + '/guide/index.html', code + '/police-chase/index.html'])]
 for (const file of files) {
   const dest = path.join(target, file)
   fs.mkdirSync(path.dirname(dest), { recursive: true })

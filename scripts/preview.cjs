@@ -8,10 +8,11 @@ function preview() {
   const files = new Map([['/', 'index.html'], ['/index.html', 'index.html']])
   for (const lang of require('../i18n/translate.cjs').languages) {
     files.set('/' + lang + '/', lang + '/index.html')
+    files.set('/' + lang + '/police-chase/', lang + '/police-chase/index.html')
     files.set('/' + lang + '/guide/', lang + '/guide/index.html')
     files.set('/' + lang + '/index.html', lang + '/index.html')
   }
-  for (const file of ['language.js', 'preview.jpg', 'sitemap.xml']) files.set('/' + file, file)
+  for (const file of ['language.js', 'preview.jpg', 'patrol.jpg', 'sitemap.xml']) files.set('/' + file, file)
   for (const name of fs.readdirSync(path.join(root, 'assets'))) {
     if (/^game-[A-Z0-9]+\.js$/.test(name)) files.set('/assets/' + name, 'assets/' + name)
   }

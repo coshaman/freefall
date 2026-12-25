@@ -270,7 +270,9 @@ function choose(value){
 }
 options.forEach((el,i)=>el.onclick=()=>choose(i))
 conditions.forEach((el,i)=>el.onclick=()=>setWeather(i))
-weather=5;choose(trained?3:4)
+// Chase page links preselect a mode. Only the Start button begins a run.
+const modeLink = globalThis.location?.hash
+weather=5;choose(modeLink==='#story'?3:modeLink==='#parkour'?2:trained?3:4)
 function capture(){
  if(document.pointerLockElement||state!=='play')return
  try{document.body.requestPointerLock()?.catch(()=>flash('마우스를 드래그해 둘러보세요'))}catch{}

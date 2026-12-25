@@ -2,6 +2,8 @@
 
 [**Play FREEFALL**](https://www.coshaman.com/freefall/) · [한국어](https://www.coshaman.com/freefall/ko/) · [English](https://www.coshaman.com/freefall/en/) · [日本語](https://www.coshaman.com/freefall/ja/) · [Español](https://www.coshaman.com/freefall/es/) · [Português](https://www.coshaman.com/freefall/pt/) · [Français](https://www.coshaman.com/freefall/fr/)
 
+[경찰차 도주와 옥상 추격전](https://www.coshaman.com/freefall/ko/police-chase/) · [Escape the police on foot or by car](https://www.coshaman.com/freefall/en/police-chase/)
+
 [파쿠르 조작과 탈출 공략](https://www.coshaman.com/freefall/ko/guide/) · [Parkour controls & police escape guide](https://www.coshaman.com/freefall/en/guide/)
 
 A first-person browser game built with Three.js. Leap between skyscrapers, slide down sloping glass roofs, escape a police chase or skydive through nine rings. Use a desktop browser with WebGL 2, a keyboard and a mouse. Open the guide in the main menu for controls.

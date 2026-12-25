@@ -1,0 +1,140 @@
+{
+  "ko": {
+    "title": "경찰차 타고 도망가는 게임과 옥상 쫓기기",
+    "description": "하수도에 숨었다가 경찰차로 도주할까요, 추격자 12명을 따돌리며 옥상을 건널까요? PC 브라우저에서 설치 없이 혼자 즐기는 무료 1인칭 추격전입니다.",
+    "alt": "도심 골목에 대기 중인 FREEFALL의 경찰차",
+    "link": "경찰 도주 게임 모드 고르기",
+    "story": "스토리 도주",
+    "parkour": "옥상 추격전",
+    "intro": "키보드와 마우스가 있는 PC에서 모드를 고른 뒤 Space로 시작하세요.",
+    "pairs": [
+      [
+        "GTA처럼 경찰한테 쫓기는 게임을 찾고 있나요?",
+        "GTA에서 경찰이 바짝 따라붙을 때 골목으로 꺾어 도망가는 순간을 좋아한다면 스토리 모드를 골라 보세요. FREEFALL은 도주에 집중한 1인용 파쿠르 게임입니다. 건물 위에서 시작해 도로와 지하를 거쳐 헬리패드까지 21개 목표를 따라갑니다."
+      ],
+      [
+        "경찰차를 타려면 어디로 가야 하나요?",
+        "초반 옥상에서 낙하산을 챙기고 지상에서 보안 케이스를 찾으세요. 남쪽 교차로로 가는 길에는 맨홀로 내려가 파란 벽감 안에서 Z를 길게 눌러 숨습니다. 지상으로 돌아온 뒤 순찰차 옆에서 Q를 누르세요. 운전부터 익히고 싶다면 튜토리얼에서 같은 순서로 연습할 수 있어요."
+      ],
+      [
+        "잡힐 듯 말 듯한 옥상 추격전만 하고 싶다면",
+        "자유 파쿠르에서 추격자를 켜고 인원을 1~12명으로 맞추세요. 처음엔 2명으로 시작해 같은 지붕을 두 번 밟지 않고 옥상 다섯 곳을 건너 보세요. 익숙해지면 12명으로 늘리고 야간에 도전해 보세요. 혼자 동선을 연습할 때는 추격자를 끌 수 있습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Run from the cops on foot or escape in a police car",
+    "description": "Pick a city escape with a patrol car and sewer hideouts, or take on up to 12 pursuers on the rooftops. Play free in your PC browser, no download.",
+    "alt": "Patrol car waiting on a city street in FREEFALL",
+    "link": "Choose a police chase mode",
+    "story": "Story escape",
+    "parkour": "Rooftop chase",
+    "intro": "Choose a mode on a PC with a keyboard and mouse. Press Space to start.",
+    "pairs": [
+      [
+        "Looking for a police chase like GTA?",
+        "If your favourite part of GTA is taking a sharp turn down an alley to lose the cops, try Story. FREEFALL is a single-player parkour game built around getting away. Follow 21 objectives from the rooftops to the streets, through the sewers and up to a helipad."
+      ],
+      [
+        "Where can I drive a cop car?",
+        "Pick up the parachute on the roof, then find the security case at street level. On the way to the southern intersection, enter a manhole and hold Z in a blue recess to hide. Once back above ground, press Q beside the patrol car. The tutorial lets you practise the escape and drive before starting the story."
+      ],
+      [
+        "Can I just play rooftop tag?",
+        "Select Free parkour, switch on pursuers and choose between 1 and 12. Try outrunning two across five different roofs without doubling back. Once you know the route, try it at night with twelve. Switch off the chase to practise jumps alone."
+      ]
+    ]
+  },
+  "ja": {
+    "title": "パトカーで逃走するゲームと屋上の鬼ごっこ",
+    "description": "下水道に隠れてパトカーで逃げるか、屋上で最大12人の追っ手をかわすか。PCのブラウザで遊べる無料の一人称パルクールゲーム。",
+    "alt": "FREEFALLの市街地に停まっているパトカー",
+    "link": "警察から逃げるモードを選ぶ",
+    "story": "ストーリーで逃走",
+    "parkour": "屋上の鬼ごっこ",
+    "intro": "キーボードとマウスのあるPCでモードを選び、Spaceで開始します。",
+    "pairs": [
+      [
+        "GTAのように警察に追われるゲームを探している？",
+        "GTAで路地に飛び込んで警察をまく瞬間が好きなら、ストーリーを選んでみてください。FREEFALLは逃走に特化した一人用のパルクールゲーム。屋上から路上、下水道を通り、21の目標をたどってヘリポートを目指します。"
+      ],
+      [
+        "パトカーに乗れるのはいつ？",
+        "屋上でパラシュートを取り、地上でケースを見つけます。南の交差点へ向かう途中でマンホールに入り、青いくぼみでZを長押しして隠れます。地上に出たらパトカーの横でQを押しましょう。チュートリアルでも運転を練習できます。"
+      ],
+      [
+        "屋上で鬼ごっこだけを楽しむには？",
+        "フリーパルクールで追跡をオンにし、人数を1〜12人から選びます。まずは2人の追っ手から逃げ、同じ屋上に戻らずに5棟を渡ってみましょう。慣れたら夜に12人で挑戦。追跡をオフにすれば一人で練習できます。"
+      ]
+    ]
+  },
+  "es": {
+    "title": "Huye a pie o escapa en un coche de policía",
+    "description": "Escóndete en las alcantarillas y conduce un coche patrulla, o esquiva hasta 12 perseguidores en los tejados. Juega gratis en tu PC sin descargas.",
+    "alt": "Coche patrulla en una calle de FREEFALL",
+    "link": "Elige un modo de persecución",
+    "story": "Huida en Historia",
+    "parkour": "Huida por los tejados",
+    "intro": "Elige un modo en un PC con teclado y ratón. Pulsa Espacio para empezar.",
+    "pairs": [
+      [
+        "¿Buscas persecuciones policiales como las de GTA?",
+        "Si lo que te gusta de GTA es girar por un callejón para despistar a la policía, prueba Historia. FREEFALL es un juego de parkour para un jugador centrado en la huida. Cumple 21 objetivos desde los tejados hasta el helipuerto, pasando por calles y alcantarillas."
+      ],
+      [
+        "¿Cuándo puedo conducir un coche patrulla?",
+        "Recoge el paracaídas en la azotea y busca el maletín en la calle. De camino al cruce sur, baja por una alcantarilla y mantén Z en un hueco azul para esconderte. Una vez fuera, pulsa Q junto al coche patrulla. También puedes practicar la conducción en el tutorial."
+      ],
+      [
+        "¿Solo quieres que te persigan por los tejados?",
+        "En Parkour libre activa la persecución y elige entre 1 y 12 perseguidores. Empieza con dos y cruza cinco tejados sin repetir ninguno. Luego prueba de noche con doce. Desactiva la persecución para practicar los saltos a solas."
+      ]
+    ]
+  },
+  "pt": {
+    "title": "Fuja a pé pelos telhados ou escape de viatura",
+    "description": "Esconda-se no esgoto e dirija uma viatura ou despiste até 12 perseguidores nos telhados. Jogo grátis de fuga da polícia para PC, sem download.",
+    "alt": "Viatura parada em uma rua de FREEFALL",
+    "link": "Escolha o modo de fuga da polícia",
+    "story": "Fuga no modo História",
+    "parkour": "Fuga pelos telhados",
+    "intro": "Escolha um modo no PC com teclado e mouse. Aperte Espaço para começar.",
+    "pairs": [
+      [
+        "Quer fugir da polícia como no GTA?",
+        "Se você gosta de dobrar a esquina no GTA e entrar em um beco para despistar a polícia, experimente o modo História. FREEFALL é um jogo de parkour para uma pessoa, focado na fuga. Cumpra 21 objetivos pelos telhados, ruas e esgotos até chegar ao heliponto."
+      ],
+      [
+        "Como pegar uma viatura?",
+        "Pegue o paraquedas no telhado e procure a maleta na rua. A caminho do cruzamento sul, desça pelo bueiro e segure Z em um recuo azul para se esconder. Ao voltar à superfície, aperte Q ao lado da viatura. Você também pode treinar a direção no tutorial."
+      ],
+      [
+        "Prefere brincar de pega-pega nos telhados?",
+        "Em Parkour livre, ative a perseguição e escolha de 1 a 12 perseguidores. Comece com dois e tente cruzar cinco telhados sem repetir nenhum. Depois, jogue à noite com doze. Para treinar os saltos sozinho, desligue a perseguição."
+      ]
+    ]
+  },
+  "fr": {
+    "title": "Fuir la police à pied ou en voiture de patrouille",
+    "description": "Cachez-vous dans les égouts, prenez le volant ou semez jusqu'à 12 poursuivants sur les toits. Jeu de poursuite gratuit sur PC sans téléchargement.",
+    "alt": "Voiture de police dans une rue de FREEFALL",
+    "link": "Choisir un mode de poursuite",
+    "story": "Fuite en mode Histoire",
+    "parkour": "Course sur les toits",
+    "intro": "Sur PC avec clavier et souris, choisissez un mode et appuyez sur Espace pour démarrer.",
+    "pairs": [
+      [
+        "Vous aimez les courses-poursuites de GTA ?",
+        "Si vous aimez bifurquer dans une ruelle pour semer la police dans GTA, essayez le mode Histoire. FREEFALL est un jeu de parkour solo centré sur la fuite. Suivez 21 objectifs des toits aux rues, traversez les égouts et rejoignez l'héliport."
+      ],
+      [
+        "Comment conduire une voiture de police ?",
+        "Prenez le parachute sur le toit et cherchez la mallette dans la rue. En chemin vers le carrefour sud, descendez dans les égouts et maintenez Z dans un renfoncement bleu pour vous cacher. De retour à la surface, appuyez sur Q près de la voiture. Le tutoriel permet aussi de s'entraîner à conduire."
+      ],
+      [
+        "Comment lancer une poursuite sur les toits ?",
+        "En Parkour libre, activez la poursuite et choisissez de 1 à 12 adversaires. Essayez de traverser cinq toits différents avec deux poursuivants sans revenir sur vos pas. Relevez ensuite le défi de nuit avec douze adversaires. Désactivez la poursuite pour vous entraîner seul."
+      ]
+    ]
+  }
+}

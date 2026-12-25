@@ -30,6 +30,18 @@ for (const lang of ['', ...languages]) {
   assert(guide.includes('<link rel="canonical" href="' + guideURL + '">'))
   assert(sitemap.includes('<loc>' + guideURL + '</loc>'))
   assert(guide.includes('href="../"'))
+  const chase = read(dir + 'police-chase/index.html')
+  const chaseURL = root + dir + 'police-chase/'
+  assert(chase.includes('<link rel="canonical" href="' + chaseURL + '">'))
+  assert(sitemap.includes('<loc>' + chaseURL + '</loc>'))
+  assert(guide.includes('href="../police-chase/"'))
+  assert(page.includes('href="./police-chase/"'))
+  assert(chase.includes('href="../#story"') && chase.includes('href="../#parkour"'))
+  assert(chase.includes('href="../guide/"'))
+  assert.equal(JSON.parse(chase.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]).url, chaseURL)
+  for (const code of languages) {
+    assert(chase.includes(`hreflang="${code}" href="${root}${code}/police-chase/"`))
+  }
   assert.equal(guide.match(/<section>/g).length, 7)
   for (const code of languages) {
     assert(guide.includes(`hreflang="${code}" href="${root}${code}/guide/"`))

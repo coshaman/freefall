@@ -20,7 +20,7 @@ async function verify() {
     page.on('pageerror', error => errors.push(error.message))
     page.on('requestfailed', request => errors.push(request.url()))
     page.on('console', message => {
-      if (message.type() === 'error') errors.push(message.text())
+      if (message.type() === 'error') errors.push(message.location().url + ' ' + message.text())
     })
     const ready = async url => {
       await page.goto(url, {waitUntil: 'commit'})
@@ -74,6 +74,14 @@ async function verify() {
     await ready(base + '/ja/')
     assert.equal(page.url(), base + '/ja/')
     assert.match(await page.locator('#choices').innerText(), /[ァ-ヶ]/)
+    await page.goto(base + '/ko/police-chase/')
+    await page.click('a[href="../#parkour"]')
+    await page.waitForSelector('#startup[hidden]', {state:'attached'})
+    assert.equal(await page.locator('#choices button').nth(2).getAttribute('class'), 'selected')
+    await page.goto(base + '/ko/police-chase/')
+    await page.click('a[href="../#story"]')
+    await page.waitForSelector('#startup[hidden]', {state:'attached'})
+    assert.equal(await page.locator('#heading').innerText(), 'LOCKDOWN')
     console.log('Regional selection, language switch, preference and deep links verified')
     await ready(pathToFileURL(path.resolve('Freefall.html')).href)
     assert.equal(await page.locator('script[src]').count(), 0)

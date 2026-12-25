@@ -1,6 +1,7 @@
 body:not(.menu) :is(#language,#guide,#subtitle){display:none}
 .menu header{z-index:5}
-#subtitle{color:#e3f2ff;font-size:clamp(14px,1.35vw,22px);margin:0 0 20px;text-shadow:0 2px 6px #071c30}
+#guide article a{display:block;color:#dcff41;margin-top:16px}
+#subtitle{display:block;letter-spacing:0;font:600 16px/1.4 "Malgun Gothic",sans-serif;transform:scaleY(.855);transform-origin:left top;word-break:keep-all;color:#e3f2ff;font-size:clamp(14px,1.35vw,22px);margin:18px 0 0;text-shadow:0 2px 6px #071c30}
 header summary{display:block;cursor:pointer;color:white;background:#071c3099;border:1px solid #ffffff55;border-radius:8px;font-size:14px;padding:11px 14px}
 summary::-webkit-details-marker{display:none}
 header details[open] summary,header summary:hover,header nav a:hover{color:#dcff41;background:#071c30}
@@ -16,7 +17,7 @@ body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 .menu main{max-width:91vw}
 .menu :is(#choices,#weather,#prefs,#settings,#actions){flex-wrap:wrap}
 @media(max-width:950px),(max-height:680px){
- #subtitle{font-size:14px;margin:0 0 12px}
+ #subtitle{font-size:14px;margin:12px 0 0}
  .menu header{top:3%;gap:6px}
  header summary{padding:8px;font-size:12px}
  .menu :is(#choices,#weather,#prefs) button{font-size:12px;padding:7px}
