@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+*.work
+*.zip
+.release-*/
+coverage/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local standalone export, captures and pre-release diagnostic scripts
+/Freefall.html
+/*.jpg
+/*.cjs
+!/build.cjs

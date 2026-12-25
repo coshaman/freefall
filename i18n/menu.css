@@ -1,0 +1,29 @@
+body:not(.menu) :is(#language,#guide,#subtitle){display:none}
+.menu header{z-index:5}
+#subtitle{color:#e3f2ff;font-size:clamp(14px,1.35vw,22px);margin:0 0 20px;text-shadow:0 2px 6px #071c30}
+header summary{display:block;cursor:pointer;color:white;background:#071c3099;border:1px solid #ffffff55;border-radius:8px;font-size:14px;padding:11px 14px}
+summary::-webkit-details-marker{display:none}
+header details[open] summary,header summary:hover,header nav a:hover{color:#dcff41;background:#071c30}
+header details>:is(nav,article){position:absolute;right:0;top:calc(100% + 10px);background:#071c30f7;border:1px solid #ffffff44;box-shadow:0 14px 42px #07152266;border-radius:14px;max-height:76vh;overflow:auto;padding:10px}
+header nav{width:186px}
+header nav a{display:block;padding:10px 16px;color:white;text-decoration:none;border-radius:8px}
+header nav [aria-current]{color:#dcff41}
+#guide article{width:min(92vw,510px);padding:20px 26px;user-select:text}
+#guide h2{font-size:20px;margin:0;color:#dcff41}
+#guide h3{font-size:16px;margin:20px 0 6px}
+body.menu #guide p{font:400 15px/1.55 system-ui;margin:0;color:#dfecff;max-width:none;white-space:normal}
+body.menu #guide p:last-child{margin-top:16px;color:#e1ff87}
+.menu main{max-width:91vw}
+.menu :is(#choices,#weather,#prefs,#settings,#actions){flex-wrap:wrap}
+@media(max-width:950px),(max-height:680px){
+ #subtitle{font-size:14px;margin:0 0 12px}
+ .menu header{top:3%;gap:6px}
+ header summary{padding:8px;font-size:12px}
+ .menu :is(#choices,#weather,#prefs) button{font-size:12px;padding:7px}
+}
+@media(max-width:640px){.menu .logo{font-size:0;gap:0}.menu .logo svg{width:28px}.menu header{top:15px}}
+@media(max-height:530px),(max-width:760px){
+ body.menu{overflow:auto}
+ body.menu #ui{height:auto;min-height:100%}
+ body.menu main,body[data-park].menu main{position:relative;top:auto;left:auto;transform:none;margin:82px 5vw 26px}
+}

@@ -1,0 +1,140 @@
+{
+  "ko": {
+    "name": "한국어",
+    "locale": "ko_KR",
+    "title": "FREEFALL | 1인칭 옥상 파쿠르 게임과 3D 자유낙하",
+    "description": "설치 없이 PC 브라우저에서 즐기는 무료 3D 파쿠르 게임. 유리 지붕을 미끄러져 경찰의 추격을 피하고, 1,200m 상공에서 낙하산 착륙에 도전하세요.",
+    "subtitle": "1인칭 옥상 파쿠르와 자유낙하",
+    "guide": "플레이 가이드",
+    "sections": [
+      [
+        "옥상 추격전에서 살아남는 법",
+        "건물 끝까지 Shift로 질주한 뒤 Space로 다음 옥상에 뛰어드세요. 경사진 유리 지붕에서는 F로 슬라이드해 속도를 올릴 수 있습니다. 파이프 앞에서 E를 길게 누르고 W로 오르면 다시 높은 곳으로 돌아갈 수 있어요."
+      ],
+      [
+        "혼자 연습하거나 경찰을 피해 도주하기",
+        "자유 파쿠르에서 추격자를 끄고 점프 거리를 익혀 보세요. 스토리의 21개 목표는 고층 옥상, 순찰차 운전, 하수도 은신으로 이어집니다. 맨홀과 차량 옆에서는 Q, 붙잡혔을 때는 Space를 누르세요."
+      ],
+      [
+        "1,200m 낙하산 착륙 챌린지",
+        "링 코스에서 아홉 개의 링을 통과하고 고도 200m 이하에서 E로 낙하산을 펴세요. 자유 비행에서는 G로 패러글라이더, J로 제트팩을 꺼낼 수 있습니다. 스토리에서는 낙하산을 얻은 뒤 B로 펼칩니다."
+      ]
+    ],
+    "note": "키보드와 마우스, WebGL 2가 필요합니다. 진행 기록은 이 브라우저에 저장됩니다. P로 일시정지하고, 파쿠르에서 V로 그래픽 부하를 줄일 수 있습니다."
+  },
+  "en": {
+    "name": "English",
+    "locale": "en_US",
+    "title": "FREEFALL | First-Person Rooftop Parkour & Skydiving Game",
+    "description": "Play free in your browser. Sprint across rooftops, slide down glass roofs, escape a police chase or try a 1,200 m parachute landing in this 3D first-person game.",
+    "subtitle": "First-person rooftop parkour and skydiving",
+    "guide": "How to play",
+    "sections": [
+      [
+        "How to clear gaps between rooftops",
+        "Hold Shift to sprint and press Space just before the edge. On a sloping glass roof, hold F to slide downhill and jump at the lip. Missed the landing? Hold E beside a pipe, then press W to climb back up."
+      ],
+      [
+        "Free parkour or a police chase",
+        "Turn pursuers off in Free parkour to practise jumps at your own pace. Story mode connects 21 objectives across rooftops, city streets and sewers. Press Q beside a patrol car or manhole and press Space to break free if caught."
+      ],
+      [
+        "The 1,200 m parachute landing challenge",
+        "In Ring run, skydive through nine rings and press E at 200 m or lower to deploy your parachute. Try a paraglider with G or a jetpack with J in Free flight. In Story mode, use B after collecting the parachute."
+      ]
+    ],
+    "note": "Play on a computer with a keyboard, mouse and WebGL 2. Progress is saved in this browser. Press P to pause or V in parkour to reduce graphics load."
+  },
+  "ja": {
+    "name": "日本語",
+    "locale": "ja_JP",
+    "title": "FREEFALL｜一人称視点の屋上パルクール・スカイダイビングゲーム",
+    "description": "インストール不要の無料3Dブラウザゲーム。ガラスの斜面を滑り、ビルの屋上を飛び移って警察の追跡をかわそう。高度1,200mからのパラシュート着地にも挑戦できます。",
+    "subtitle": "屋上パルクールと自由落下を一人称視点で体験",
+    "guide": "遊び方",
+    "sections": [
+      [
+        "ビルの屋上を飛び移るコツ",
+        "Shift を押しながら走り、屋上の端で Space を押してジャンプ。傾いたガラス屋根では F で滑って勢いをつけよう。落ちそうになったら、パイプのそばで E を長押しし、W で登れます。"
+      ],
+      [
+        "一人で練習するか、警察から逃げるか",
+        "フリーパルクールでは追手をオフにして練習できます。ストーリーには屋上や市街地、下水道を巡る21の目標があります。パトカーやマンホールのそばで Q を押し、捕まったら Space で振りほどこう。"
+      ],
+      [
+        "高度1,200mからの着地チャレンジ",
+        "リングコースでは9つのリングをくぐり、高度200m以下で E を押して開傘します。自由飛行では G でパラグライダー、J でジェットパックを使えます。ストーリーで入手したパラシュートは B で開きます。"
+      ]
+    ],
+    "note": "キーボード、マウス、WebGL 2 対応の PC が必要です。進行状況はこのブラウザに保存されます。P で一時停止、パルクールでは V で軽量モードに切り替えられます。"
+  },
+  "es": {
+    "name": "Español",
+    "locale": "es_ES",
+    "title": "FREEFALL | Juego de parkour en azoteas y paracaidismo 3D",
+    "description": "Juega gratis en tu navegador. Salta entre edificios en primera persona, deslízate por tejados de cristal y escapa de la policía o lánzate en paracaídas desde 1.200 m.",
+    "subtitle": "Parkour en azoteas y caída libre en primera persona",
+    "guide": "Cómo jugar",
+    "sections": [
+      [
+        "Cómo saltar de una azotea a otra",
+        "Corre con Shift y pulsa Espacio justo antes del borde. Mantén F para deslizarte por un tejado de cristal inclinado y salta al final. Para volver a subir, mantén E junto a un tubo y pulsa W."
+      ],
+      [
+        "Parkour libre o persecución policial",
+        "Desactiva a los perseguidores en Parkour libre para ensayar los saltos. Los 21 objetivos de Historia te llevan por azoteas, calles y alcantarillas. Pulsa Q junto a una patrulla o una tapa de alcantarilla. Si te atrapan, pulsa Espacio para soltarte."
+      ],
+      [
+        "Aterriza en paracaídas desde 1.200 m",
+        "En Aros, atraviesa nueve aros y pulsa E a 200 m de altura o menos para abrir el paracaídas. En Vuelo libre, usa G para el parapente o J para la mochila propulsora. En Historia, abre el paracaídas con B tras recogerlo."
+      ]
+    ],
+    "note": "Necesitas un PC con teclado, ratón y WebGL 2. El progreso se guarda en este navegador. Pulsa P para pausar o V en parkour para reducir la carga gráfica."
+  },
+  "pt": {
+    "name": "Português",
+    "locale": "pt_BR",
+    "title": "FREEFALL | Jogo de parkour nos telhados e salto de paraquedas",
+    "description": "Jogue grátis no navegador em primeira pessoa. Salte entre prédios, deslize por telhados de vidro, fuja da polícia ou treine o pouso de paraquedas a partir de 1.200 m.",
+    "subtitle": "Parkour nos telhados e queda livre em primeira pessoa",
+    "guide": "Como jogar",
+    "sections": [
+      [
+        "Como saltar de um prédio para outro",
+        "Segure Shift para correr e aperte Espaço pouco antes da borda. Use F para deslizar pelo telhado de vidro inclinado e salte no fim da descida. Para voltar ao topo, segure E perto de um cano e suba com W."
+      ],
+      [
+        "Parkour livre ou perseguição policial",
+        "Desative os perseguidores no Parkour livre para treinar os saltos. Os 21 objetivos do modo História passam por telhados, ruas e esgotos. Use Q perto de uma viatura ou de um bueiro. Se alguém te agarrar, aperte Espaço para escapar."
+      ],
+      [
+        "Desafio de paraquedismo a 1.200 m",
+        "Em Argolas, passe pelas nove argolas e aperte E a 200 m de altura ou menos para abrir o paraquedas. No Voo livre, use G para o parapente ou J para o jetpack. No modo História, pegue o paraquedas e abra com B."
+      ]
+    ],
+    "note": "Use um computador com teclado, mouse e WebGL 2. O progresso fica salvo neste navegador. Aperte P para pausar ou V no parkour para reduzir a carga gráfica."
+  },
+  "fr": {
+    "name": "Français",
+    "locale": "fr_FR",
+    "title": "FREEFALL | Jeu de parkour sur les toits et de chute libre 3D",
+    "description": "Jouez gratuitement dans votre navigateur. Sautez entre les immeubles en vue subjective, échappez à la police ou tentez un saut en parachute à 1 200 m d'altitude.",
+    "subtitle": "Parkour sur les toits et chute libre à la première personne",
+    "guide": "Comment jouer",
+    "sections": [
+      [
+        "Comment sauter d'un toit à l'autre",
+        "Maintenez Shift pour sprinter et appuyez sur Espace juste avant le bord. Sur une verrière en pente, glissez avec F pour prendre de la vitesse. Pour remonter, maintenez E près d'un tuyau puis appuyez sur W."
+      ],
+      [
+        "Parkour libre ou course-poursuite",
+        "Désactivez les poursuivants en mode Parkour libre pour vous entraîner. Les 21 objectifs du mode Histoire vous font traverser les toits, les rues et les égouts. Appuyez sur Q près d'une voiture de police ou d'une plaque d'égout. Pour vous dégager, appuyez sur Espace."
+      ],
+      [
+        "Atterrir en parachute depuis 1 200 m",
+        "Dans le mode Anneaux, traversez les neuf anneaux et ouvrez le parachute avec E à 200 m ou moins. En Vol libre, utilisez G pour le parapente ou J pour le jetpack. En mode Histoire, ramassez le parachute puis déployez-le avec B."
+      ]
+    ],
+    "note": "Un ordinateur avec clavier, souris et WebGL 2 est nécessaire. La progression est sauvegardée dans ce navigateur. P met le jeu en pause et V allège les graphismes en parkour."
+  }
+}
