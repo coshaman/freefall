@@ -295,6 +295,8 @@ document.addEventListener('pointerlockchange',()=>{
 })
 function live(){
  $('home').removeAttribute('data-paused');state='play';document.body.className='live';last=performance.now();audio();capture()
+ // Do not count menu shader compilation or the pause interval as gameplay.
+ resetSample()
 }
 function clear(){
  courier.training=null
@@ -356,6 +358,7 @@ window.onkeydown=e=>{
  }
  if(k==='KeyV'&&park){
   saver=!lightweight();automatic=false;slow=0
+  resetSample()
   try{localStorage.parkSaver=saver?'1':'0'}catch{}
   resize();setWeather(weather)
   flash(saver?'저사양 모드 켜짐':'저사양 모드 꺼짐')
@@ -712,6 +715,9 @@ function view(){
  caption('help',chute?(y>28?'W A S D  착륙 지점 조준　 SHIFT  빠른 하강':'착륙 준비  ·  자동 감속'):y<340?'고도 200m 이하에서 E  ·  낙하산':'마우스 시선　 C 아래 보기　 SPACE 허우적대기　 SHIFT 급강하')
 }
 let fastFrames=0,lastRate=0,trial=0,locked=false,late=0
+function resetSample(){
+ frames=elapsed=fastFrames=late=slow=0
+}
 function loop(now){
  requestAnimationFrame(loop)
  let delta=Math.max(0,(now-last)/1000);last=now;tau+=delta
@@ -746,8 +752,11 @@ function loop(now){
  // Don't keep reducing resolution if the display or browser caps frame cadence.
  if(park){
   // Downshift only once per session. Avoid repeated reallocations in gameplay.
-  slow=state==='play'&&(fps<52||late>=3)?slow+1:Math.max(0,slow-.35)
-  if(!lightweight()&&(slow>=1.6||late>=7)){
+  const playing=state==='play'&&!photo&&!document.hidden
+  // Require two bad windows unless over half of the frames miss 30 Hz.
+  // A few expensive startup frames should not disable effects for a session.
+  slow=playing&&(fps<52||late>frames*.08)?slow+1:0
+  if(playing&&!lightweight()&&(slow>=2||(late>=7&&late>frames*.5))){
    automatic=true;resize();setWeather(weather);slow=0
   }
   trial=0;locked=false
