@@ -1,4 +1,5 @@
 import {drawSky} from './skyline'
+import {finishMaterial} from './surfaces'
 import * as T from 'three'
 import {batch} from './interiors'
 
@@ -8,7 +9,7 @@ export function gardens(group,runner,night){
  const leaves=batch(group,4200,new T.MeshLambertMaterial(),new T.IcosahedronGeometry(.5,0))
  const shade=batch(group,520,new T.MeshBasicMaterial({transparent:true,opacity:.24,depthWrite:false}),new T.CircleGeometry(.5,14))
  const pool=batch(group,90,new T.MeshPhongMaterial({shininess:96,specular:0x95fbff}),new T.CylinderGeometry(.5,.5,1,40))
- const glass=batch(group,64,new T.MeshPhongMaterial({shininess:110,specular:0xffffff,transparent:true,opacity:.32,depthWrite:false}))
+ const glass=batch(group,64,finishMaterial('glass',{transparent:true,opacity:.52,depthWrite:false}))
  const loops=batch(group,160,new T.MeshStandardMaterial({metalness:.25,roughness:.33,emissive:0x391702}),new T.TorusGeometry(1,.066,8,52))
  const fins=batch(group,2400,new T.MeshLambertMaterial())
  const spires=batch(group,540,new T.ShaderMaterial({
@@ -22,14 +23,23 @@ export function gardens(group,runner,night){
    vec3 r=reflect(eye,norm);
    vec2 uv=vec2(abs(norm.x)>.5?wp.z:wp.x,wp.y)/vec2(2.45,3.35);
    vec2 f=fract(uv);
-   float lit=fract(sin(dot(floor(uv),vec2(42.6,13.45)))*43758.);
-   float slit=step(.055,f.x)*step(.11,f.y);
+   vec2 unit=floor(uv);
+   // Vary office occupancy by building as well as window. Blend the thin
+   // mullions out in the distance rather than letting them shimmer.
+   float building=floor((abs(norm.x)>.5?wp.x:wp.z)*.1);
+   float lit=fract(sin(dot(unit,vec2(42.6,13.45))+building*3.7)*43758.);
+   vec2 pixel=min(fwidth(uv),vec2(.48));
+   vec2 edge=smoothstep(vec2(.045,.09)-pixel*.45,vec2(.045,.09)+pixel*.45,min(f,1.-f));
+   float slit=edge.x*edge.y;
    vec3 sky=mix(vec3(.99,.57,.31),vec3(.11,.41,.65),smoothstep(-.1,.48,r.y));
    sky=mix(vec3(.024,.079,.119),sky,smoothstep(-.12,.16,r.y+.12*sin(r.x*29.)));
    sky+=vec3(.63,.51,.22)*pow(max(0.,dot(r,normalize(vec3(.28,.17,-.9)))),16.);
    vec3 tint=mix(sky,vec3(.01,.034,.083),night);
    tint*=.51+.41*lit;
-   tint+=vec3(1.,.61,.26)*step(.78,lit)*(.08+night*.92);
+   float lamp=fract(lit*41.);
+   vec3 light=mix(vec3(1.,.52,.19),vec3(.51,.78,1.),smoothstep(.52,.94,lamp));
+   float blind=mix(.21,1.,smoothstep(.12,.24,f.y+.22*sin(lamp*22.)));
+   tint+=light*step(.79,lit)*(.08+night*1.86)*blind*(.47+.53*fract(lit*513.));
    vec3 color=mix(vec3(.025,.051,.078),tint,slit);
    float haze=1.-exp(-fogDensity*fogDensity/(gl_FragCoord.w*gl_FragCoord.w));
    gl_FragColor=vec4(mix(color,fogColor,haze),1.);

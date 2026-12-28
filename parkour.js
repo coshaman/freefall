@@ -2,6 +2,7 @@ import {extendCity,edge} from './skyline'
 import {design,deckAt,furnish} from './blocks'
 import * as T from 'three'
 import {windows} from './city'
+import {finishMaterial} from './surfaces'
 const spacing=32,outer=20
 const sides=[[0,1],[1,0],[0,-1],[-1,0]]
 const clamp=T.MathUtils.clamp
@@ -83,11 +84,15 @@ export function createPark(group,map,night,sound,notice,story=false){
    mesh.setMatrixAt(mesh.count,matrix);mesh.setColorAt(mesh.count++,color.set(c))
   }
  }
- const cap=batch(cube,new T.MeshLambertMaterial({map:surface()}),1800)
+ const cap=batch(cube,finishMaterial('concrete',{map:surface()}),1800)
+ const ramp=story?cap:batch(cube,finishMaterial('glass',{color:0x568ba7}),360)
+ const detail=batch(cube,new T.MeshStandardMaterial({metalness:.36,roughness:.48}),2600)
+ const beacon=batch(cube,new T.MeshBasicMaterial({color:new T.Color(3.8,3.2,2.6)}),360)
  const tower=batch(cube,glass,1800)
  const box=batch(cube,solid,story?4400:1850),stripe=batch(cube,paint,story?3400:880),pipe=batch(tube,paint,story?2250:240)
- const steelPipe=batch(tube,solid,story?2800:1024)
- const rail=batch(new T.CylinderGeometry(.51,.51,1,10).rotateZ(Math.PI/2),solid,100)
+ const steel=new T.MeshStandardMaterial({metalness:.45,roughness:.34})
+ const steelPipe=batch(tube,steel,story?2800:1024)
+ const rail=batch(new T.CylinderGeometry(.51,.51,1,10).rotateZ(Math.PI/2),steel,100)
  const floor=new T.Mesh(new T.PlaneGeometry(4000,4000),new T.MeshLambertMaterial({color:0x4f5b68}))
  floor.position.y=story?-.35:0;floor.rotation.x=-Math.PI/2;group.add(floor)
  const yellow=0xffc21a,lime=0xd5ff39,ink=0x25394c
@@ -276,7 +281,8 @@ export function createPark(group,map,night,sound,notice,story=false){
    if(r.parkland)continue
    if(!r.sky){
    if(!r.round&&!r.open&&!r.atrium){
-   cap(x,base-.36,z,size*2,.72,size*2,r.top,r.slope)
+   const deck=r.slope?ramp:cap
+   deck(x,base-.36,z,size*2,.72,size*2,r.top,r.slope)
    if(!story||h<=60)tower(x,base/2-.3,z,size*2-.5,base-.6,size*2-.5,r.tint,r.slope)
    }
    if(story||cell.d<=(low?25:64))for(const q of r.wings){
@@ -287,6 +293,34 @@ export function createPark(group,map,night,sound,notice,story=false){
    }
    if(story?cell.d>64:cell.d>(low?10:20))continue
    const close=cell.d<=(low?2:5)
+   // Seeded service hardware, generated only when entering a new city cell.
+   // Attach to existing geometry so the running lanes stay unobstructed.
+   if(!low&&cell.d<=10&&!r.open&&!r.round&&!r.atrium){
+    const seed=Math.abs(r.id*31+r.style*17)
+    const metal=seed%2?0x455669:0x657787
+    for(const side of [-1,1]){
+     const dx=side*(size-.48),dz=(seed%2?1:-1)*(size-.48)
+     const y=base+dz*r.slope
+     detail(x+dx,y+.06,z+dz,.33,.12,.33,0x26313b)
+     beacon(x+dx,y+.18,z+dz,.19,.15,.19,seed%3?0xff4520:0x6bceff)
+     if(close&&!r.sky){
+      const length=4+seed%6
+      for(let k=0;k<4;k++){
+       const sx=side*(size-.55-k*.3)
+       detail(x+sx,base-.8-length/2,z+size-.1,.105,length,.26,metal)
+      }
+     }
+    }
+    if(close)for(const o of r.items){
+     if(o.width<1.5||o.height<1||o.depth<1.5)continue
+     const n=5+seed%4
+     for(let k=0;k<n;k++){
+      const y=o.h-.19-.62*o.height*k/n
+      detail(o.x,y,o.z-o.depth*.5-.024,o.width*.72,.055,.06,metal)
+     }
+     for(const s of [-1,1])detail(o.x+s*o.width*.46,o.h-o.height*.51,o.z,.085,o.height*.97,o.depth+.04,0x394758)
+    }
+   }
    const accent=[0xff9864,0xffbe5b,0x5bd6ff,0xf68b6c,0x6ae5cb][r.style]
    if(!r.round&&!r.atrium&&!r.open&&(story||cell.d<=10)&&!r.wings.length){
     // Light strips and staggered bands stay within the existing wall bounds.
@@ -309,6 +343,11 @@ export function createPark(group,map,night,sound,notice,story=false){
     stripe(b.x,b.h-.04,b.z,b.w*2+.04,.1,b.d*2+.04,0x4dffef)
    }
    if(r.slope&&!r.sky){
+    if(!story&&close&&!low)for(let k=-3;k<=3;k++){
+     const delta=size*k/4
+     detail(x+delta,h+.006,z,.065,.012,size*2,0x203547,r.slope)
+     detail(x,h+.006+delta*r.slope,z+delta,size*2,.012,.065,0x294252)
+    }
     for(let s of [-1,1]){
      stripe(x+s*3.3,h+.022,z,.22,.03,size*1.9,0x29edff,r.slope)
      if(close)for(let k=-2;k<=2;k++)stripe(x+s*2,h+r.slope*k*4+.03,z+k*4,1,.02,.25,0xd9ffff,r.slope)

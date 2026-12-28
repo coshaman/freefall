@@ -1,6 +1,7 @@
 import * as T from 'three'
 import {batch} from './interiors'
 import {deckAt} from './blocks'
+import {finishMaterial} from './surfaces'
 
 export const edge=13
 // Main spine and two parallel lanes share the elevation at each jump lip.
@@ -59,7 +60,8 @@ export function extendCity(roofs){
 }
 export function drawSky(group,runner,facade){
  const shell=batch(group,18000),trim=batch(group,24000)
- const glass=batch(group,600,new T.MeshPhongMaterial({color:0xb4ebff,transparent:true,opacity:.46,shininess:112,specular:0xfff9ee,depthWrite:false}))
+ const glass=batch(group,600,finishMaterial('glass',{color:0xb4ebff,transparent:true,opacity:.68,depthWrite:false}))
+ const rooftop=batch(group,2200,finishMaterial('concrete'))
  const helipad=batch(group,180,new T.MeshLambertMaterial(),new T.RingGeometry(7.5,7.8,40).rotateX(-Math.PI/2))
  const matrix=new T.Matrix4()
  function skew(pool,x,y,z,w,h,d,col,slope=0){
@@ -103,8 +105,8 @@ export function drawSky(group,runner,facade){
   }else{
    // Fill the wedge down to the level facade, keeping the bottom inside the tower.
    const depth=2*(base-top)+.1
-   skew(shell,x,base-depth/2,z,24,depth,24,cap,slope)
-   for(const w of r.wings)shell(w.x,(w.h+base)/2,w.z,w.w*2,w.h-base,w.d*2,cap)
+   skew(rooftop,x,base-depth/2,z,24,depth,24,cap,slope)
+   for(const w of r.wings)rooftop(w.x,(w.h+base)/2,w.z,w.w*2,w.h-base,w.d*2,cap)
    if(type==='pad'){
     helipad(x,h+.028,z,1,1,1,0xf2dfb0)
     for(const s of [-1,1])trim(x+s*2,h+.018,z,.78,.026,8,0xf3ecdf)
@@ -139,5 +141,5 @@ export function drawSky(group,runner,facade){
    }
   }
  }
- for(const pool of [shell,trim,glass,helipad])pool.partition()
+ for(const pool of [shell,trim,rooftop,glass,helipad])pool.partition()
 }

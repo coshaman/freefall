@@ -85,8 +85,15 @@ export function windows(mat,night){
  mat.onBeforeCompile=s=>{
   s.uniforms.night=night
   s.fragmentShader='uniform float night;\n'+s.fragmentShader.replace('#include <opaque_fragment>',`
-   float lit=smoothstep(.04,.17,diffuseColor.r-diffuseColor.b);
-   outgoingLight+=night*lit*vec3(1.45,.75,.24);
+   float lit=0.;
+   #ifdef USE_MAP
+    lit=smoothstep(.04,.17,sampledDiffuseColor.r-sampledDiffuseColor.b);
+   #endif
+   vec3 viewRay=normalize(vViewPosition);
+   float glint=pow(1.-max(0.,dot(viewRay,normal)),3.);
+   vec3 outside=inverseTransformDirection(reflect(-viewRay,normal),viewMatrix);
+   outgoingLight+=vec3(.24,.4,.6)*(.08+.46*glint)*smoothstep(-.35,.62,outside.y)*(1.-.9*night);
+   outgoingLight+=night*lit*vec3(3.4,1.8,.61);
    #include <opaque_fragment>`)
  }
 }

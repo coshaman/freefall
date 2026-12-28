@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {batch} from './interiors'
+import {finishMaterial} from './surfaces'
 
 // Reuse deterministic, mipmapped surface detail across the whole street grid.
 export function pavement(group,roofs){
@@ -34,7 +35,7 @@ export function pavement(group,roofs){
  })
  if(!asphalt)return
  asphalt.wrapS=asphalt.wrapT=T.RepeatWrapping;asphalt.repeat.set(95,95)
- const road=new T.Mesh(new T.PlaneGeometry(950,950),new T.MeshLambertMaterial({map:asphalt}))
+ const road=new T.Mesh(new T.PlaneGeometry(950,950),finishMaterial('asphalt',{map:asphalt}))
  road.rotation.x=-Math.PI/2;road.position.y=-.048;road.renderOrder=3;group.add(road)
  const slabs=texture(512,512,g=>{
   g.fillStyle='#53616a';g.fillRect(0,0,512,512)
@@ -47,7 +48,7 @@ export function pavement(group,roofs){
   flecks(g,12000)
  })
  slabs.wrapS=slabs.wrapT=T.RepeatWrapping;slabs.repeat.set(4,4)
- const walk=batch(group,800,new T.MeshLambertMaterial({map:slabs}),new T.PlaneGeometry())
+ const walk=batch(group,800,finishMaterial('sidewalk',{map:slabs}),new T.PlaneGeometry())
  for(const r of roofs.values())walk(r.x,-.004,r.z,26.68,26.68,1,0xffffff,0,-Math.PI/2)
  walk.mesh.renderOrder=2;walk.send()
  // Twelve shop interiors in one atlas. The perspective frames, shelving and

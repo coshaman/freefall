@@ -1,4 +1,5 @@
 import {tr} from './i18n/translate.cjs'
+import {cinema} from './cinema'
 import {extraction} from './extraction'
 import {training} from './tutorial'
 import {streetVisibility} from './visibility'
@@ -140,6 +141,7 @@ const downtown=streets(town,courier,squad,tone,flash),pedestrians=cityLife(town,
 gardens(town,courier,night);districts(town,courier);pavement(town,courier.roofs)
 const selectStreets=streetVisibility(town)
 const flight=extraction(town,downtown.task)
+const renderCity=cinema(R,scene,cam,sky,night)
 const accents=new Set()
 for(const mesh of town.children){
  if(mesh.isInstancedMesh&&mesh.material.isMeshBasicMaterial&&!mesh.material.map&&!mesh.material.transparent&&mesh.material.color.getHex()===0xffffff)accents.add(mesh.material)
@@ -735,7 +737,7 @@ function loop(now){
  const driving=story&&runner.car&&!photo
  $('cockpit').hidden=!driving
  $('cracked').style.opacity=story?runner.crash*.8:0
- R.render(story&&runner.under?downtown.ops.drain.scene:scene,cam)
+ renderCity(now,park?runner:null,park?lightweight():scale<.8,story&&runner.under?downtown.ops.drain.scene:null)
  if(firstFrame){$('startup').hidden=true;firstFrame=false}
  elapsed+=delta;frames++;if(delta<.021)fastFrames++;if(delta>.034)late++
  if(elapsed>=1){

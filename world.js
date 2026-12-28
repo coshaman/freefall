@@ -95,7 +95,7 @@ export function atmosphere(scene,night,sun,ambient){
     float stripe=sin(d.x*17.+d.z*5.+d.y*91.)*.28+sin(d.z*13.-d.y*134.)*.16+sin(d.y*247.+d.x*12.)*.11;
     col=mix(col,vec3(1.,.79,.65),.36*(1.-night)*smoothstep(.18,.52,stripe)*smoothstep(-.01,.17,d.y)*(1.-smoothstep(.26,.63,d.y)));
     col+=vec3(1.,.46,.12)*exp(-disk*4.)*.54*(1.-night);
-    col+=(1.-night)*vec3(1.,.9,.75)*(1.-smoothstep(.038,.043,disk)+.32*exp(-8.*disk));
+    col+=(1.-night)*vec3(1.,.9,.75)*(5.*(1.-smoothstep(.032,.04,disk))+.32*exp(-8.*disk));
     vec3 grid=floor(d*320.);
     col+=night*height*step(.998,fract(sin(dot(grid,vec3(31.1,17.7,59.3)))*43758.54))*.8;
     if(parkSky>0. && d.y>-.17){
@@ -158,10 +158,11 @@ export function atmosphere(scene,night,sun,ambient){
  const temp=new T.Color(),u=sky.material.uniforms,wx=weather.material.uniforms
  const bolt=new T.Line(new T.BufferGeometry().setFromPoints(Array.from({length:19},(_,j)=>new T.Vector3(j*1.4+Math.random()*8,120-6*j,-100))),new T.LineBasicMaterial({color:0xebfaff,fog:false}))
  bolt.visible=false;scene.add(bolt)
- const climate={hour:16,rain:0,flash:0,label:'',set,update,cycle}
+ const climate={hour:16,rain:0,flash:0,label:'',set,update,cycle,solar:u.solar}
  function cycle(t,park,low,inside,story){
   const auto=mode===5,hour=auto?(16+t/7.5)%24:mode===4?0:mode===1?22:14
   climate.hour=hour;u.solar.value=auto?.035+.64*Math.max(0,Math.cos((hour-12)*Math.PI/12)):.48
+  sun.position.set(.78,Math.max(.18,u.solar.value),-.5)
   const phase=t%180,round=Math.floor(t/180)
   const smooth=T.MathUtils.smoothstep
   const shower=(start,end)=>smooth(phase,start,start+6)*(1-smooth(phase,end-7,end))
